@@ -1,0 +1,55 @@
+/* ===== PATIENT APPOINTMENT CARD ===== */
+
+.patient-appointment-card {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.patient-appointment-add {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.patient-appointment-input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.patient-appointment-add-button {
+  padding: 8px 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.patient-appointment-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.patient-appointment-item-done {
+  opacity: 0.5;
+}
+
+.patient-appointment-item-today {
+  background: #fef3c7;
+}
+
+.patient-appointment-done-button {
+  padding: 4px 8px;
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
