@@ -3,6 +3,7 @@ import FavoriteIcon from "@mui/icons-material/Favorite";
 import OpacityIcon from "@mui/icons-material/Opacity";
 import ThermostatIcon from "@mui/icons-material/Thermostat";
 import { colors } from "../../styles/colors";
+import "../../styles/patient/VitalsGrid.css";
 
 export default function VitalsGrid({
   heartRate,
@@ -11,7 +12,7 @@ export default function VitalsGrid({
   thresholds,
 }) {
   return (
-    <div className="vitals-grid">
+    <div className="patient-vitals-grid">
 
       <VitalCard
         title="Heart Rate"
@@ -21,9 +22,10 @@ export default function VitalsGrid({
           <FavoriteIcon
             style={{
               fontSize: "28px",
-              color: heartRate > thresholds.heartRate
-                ? colors.status.danger 
-                : colors.status.success
+              color:
+                heartRate > thresholds.heartRate
+                  ? colors.status.danger
+                  : colors.status.success,
             }}
           />
         }
@@ -35,7 +37,7 @@ export default function VitalsGrid({
           background:
             heartRate > thresholds.heartRate
               ? colors.status.dangerBg
-              : colors.background.card
+              : colors.background.card,
         }}
       />
 
@@ -47,9 +49,10 @@ export default function VitalsGrid({
           <OpacityIcon
             style={{
               fontSize: "28px",
-              color: spo2 < thresholds.spo2
-                ? colors.status.warning
-                : colors.status.success
+              color:
+                spo2 < thresholds.spo2
+                  ? colors.status.warning
+                  : colors.status.success,
             }}
           />
         }
@@ -61,7 +64,7 @@ export default function VitalsGrid({
           background:
             spo2 < thresholds.spo2
               ? colors.status.warningBg
-              : colors.background.card
+              : colors.background.card,
         }}
       />
 
@@ -76,7 +79,7 @@ export default function VitalsGrid({
               color:
                 temperature > thresholds.temperature
                   ? colors.status.danger
-                  : colors.status.success
+                  : colors.status.success,
             }}
           />
         }
@@ -88,7 +91,7 @@ export default function VitalsGrid({
           background:
             temperature > thresholds.temperature
               ? colors.status.dangerBg
-              : colors.background.card
+              : colors.background.card,
         }}
       />
 
