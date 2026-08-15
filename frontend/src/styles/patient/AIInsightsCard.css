@@ -1,0 +1,86 @@
+/* ===== PATIENT AI INSIGHTS CARD ===== */
+
+.patient-ai-insights-card {
+  margin-top: 20px;
+  background: var(--patient-ai-card-bg);
+  box-shadow: var(--patient-ai-card-shadow);
+  border-radius: 14px;
+  padding: 18px;
+  transition: all 0.3s ease;
+}
+
+.patient-ai-insights-card.patient-risk-high {
+  animation: patient-ai-pulse 1.4s ease-out infinite;
+  border-left: 4px solid var(--patient-ai-danger);
+}
+
+.patient-ai-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.patient-ai-insights-title {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.patient-ai-description {
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.patient-ai-risk-level {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.patient-ai-risk-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.patient-ai-status {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.patient-ai-section {
+  margin-bottom: 14px;
+}
+
+.patient-ai-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.patient-ai-section-text {
+  margin-top: 4px;
+}
+
+.patient-ai-actions {
+  margin-top: 6px;
+  padding-left: 18px;
+}
+
+@keyframes patient-ai-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(239, 68, 68, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
