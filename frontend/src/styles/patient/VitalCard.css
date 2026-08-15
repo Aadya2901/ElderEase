@@ -1,0 +1,47 @@
+/* ===== PATIENT VITAL CARD ===== */
+
+.patient-vital-card {
+  padding: 16px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  text-align: left;
+
+  transition: all 0.2s ease;
+}
+
+.patient-vital-card__info {
+  /* Left-side information container */
+}
+
+.patient-vital-card__title {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.patient-vital-card__value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.patient-vital-card__unit {
+  font-size: 16px;
+}
+
+.patient-vital-card__icon {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
