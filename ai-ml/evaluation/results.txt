@@ -1,0 +1,29 @@
+ElderEase Prototype ML Evaluation
+========================================
+Model: Random Forest Classifier
+Dataset: Synthetic prototype health data
+Features: heartRate, spo2, temperature
+Training samples: 960
+Test samples: 240
+Accuracy: 1.0000
+
+Classification Report
+----------------------------------------
+              precision    recall  f1-score   support
+
+        HIGH       1.00      1.00      1.00       171
+         LOW       1.00      1.00      1.00        21
+      MEDIUM       1.00      1.00      1.00        48
+
+    accuracy                           1.00       240
+   macro avg       1.00      1.00      1.00       240
+weighted avg       1.00      1.00      1.00       240
+
+Confusion Matrix
+----------------------------------------
+Labels: ['HIGH', 'LOW', 'MEDIUM']
+[[171   0   0]
+ [  0  21   0]
+ [  0   0  48]]
+
+Note: This model is a software prototype and is not clinically validated.
