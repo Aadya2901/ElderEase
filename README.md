@@ -2,13 +2,6 @@
 
 > Real-time IoT-based elderly health monitoring with proactive alerts and caregiver support.
 
-![Version](https://img.shields.io/badge/version-v1.1-blue)
-![Architecture](https://img.shields.io/badge/architecture-modular-success)
-![Phase](https://img.shields.io/badge/phase-2-orange)
-![Status](https://img.shields.io/badge/status-active-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-green)
-![FOSS](https://img.shields.io/badge/FOSS-compliant-brightgreen)
-
 ---
 
 # 📄 Abstract
@@ -230,6 +223,34 @@ This architecture represents a scalable, real-world deployment of ElderEase with
 
 ---
 
+## 🧠 AI/ML Risk Prediction
+
+ElderEase includes a prototype machine-learning component for health-risk
+prediction.
+
+The ML module uses:
+- Heart Rate
+- SpO₂
+- Temperature
+
+A Random Forest classifier is trained on a synthetic prototype dataset to
+classify health-risk levels as:
+- LOW
+- MEDIUM
+- HIGH
+
+The trained model is stored as `model.pkl`. The `predict.py` script accepts
+vital-sign values and returns the predicted risk level along with model
+confidence.
+
+The AI/ML implementation is located in the `AI-ML/` directory.
+
+> **Note:** The dataset is synthetic and the model is a software prototype.
+> It is not clinically validated and should not be considered a medical
+> diagnosis system.
+
+---
+
 ⚠ **Implementation Note**
 
 The system is fully designed for real IoT hardware integration.
@@ -273,7 +294,7 @@ Primary Responsibilities
 - Design system architecture
 - Develop frontend monitoring dashboard
 - Implement data visualization components
-- Design AI/ML health prediction models (future phase)
+- Develop and evaluate the AI/ML health-risk prediction prototype
 
 ---
 
@@ -330,10 +351,11 @@ Primary Responsibilities
 • Authentication system  
 • Role-based access control  
 
-### Phase 5 — AI/ML Intelligence
-• Anomaly detection models  
-• Predictive health risk scoring  
-• Early warning analytics  
+### Phase 5 — AI/ML Intelligence — Implemented Prototype
+• Synthetic health dataset
+• Random Forest risk classification
+• Predictive health risk scoring
+• Model evaluation and confidence estimation 
 
 ### Phase 6 — IoT Hardware Integration (Future)
 • Real health sensors  
