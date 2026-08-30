@@ -266,8 +266,7 @@ The architecture is ready for direct integration with real sensors in future pha
 
 # 🛠️ Tech Stack
 
-```
-| Layer           | Technology          | Purpose                             |
+| Layer           | Technology          | Purpose                                      |
 |-----------------|--------------------|--------------------------------------|
 | Runtime         | Node.js            | Runs Node-RED and backend services   |
 | Core Engine     | Node-RED           | Flow-based health data simulation    |
